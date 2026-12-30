@@ -13,8 +13,8 @@ DSH 把会话、记忆、配置都放在 `~\.dsh`（Windows：`C:\Users\<你>\.d
 ## 三步上手
 
 ### 1. 下载
-推荐用 [Releases](https://github.com/aetherecho77/dsh-emergency-kit/releases) 里的 `DSH急救箱-安装包-v0.1.exe` 双击安装（选安装位置 → 创建快捷方式 → 安装后启动）。
-也可以下载 `DSH急救箱-用户态-v0.1.zip` 解压到任意文件夹（不要直接在压缩包里双击）。
+推荐用 [Releases](https://github.com/aetherecho77/dsh-emergency-kit/releases) 里的 `DSH-Emergency-Kit-v0.1.0-setup.exe`（DSH 急救箱 · 安装程序）双击安装（选安装位置 → 创建快捷方式 → 安装后启动）。
+也可以下载 `DSH-Emergency-Kit-v0.1.0-portable.zip`（绿色包）解压到任意文件夹（不要直接在压缩包里双击）。
 要求：Windows 10 / 11 x64，系统自带 PowerShell 5.1（不用装 Python / Node / .NET 运行时，也不需要管理员权限）。
 首次运行如果 SmartScreen 提示「已保护你的电脑」：点「更多信息」→「仍要运行」（脚本未签名，属正常提示）。
 

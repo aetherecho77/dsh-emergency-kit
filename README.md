@@ -37,7 +37,7 @@ DSH（DeepSeek Harness 桌面版）把会话、记忆、配置都放在 `~\.dsh`
 
 ### 方式 A：exe 安装包（推荐）
 
-从 [Releases](https://github.com/aetherecho77/dsh-emergency-kit/releases) 下载 `DSH急救箱-安装包-v0.1.exe`，双击：
+从 [Releases](https://github.com/aetherecho77/dsh-emergency-kit/releases) 下载 `DSH-Emergency-Kit-v0.1.0-setup.exe`（DSH 急救箱 · 安装程序），双击：
 
 1. 选安装位置（默认 `%LOCALAPPDATA%\Programs\DSH-Emergency-Kit`）
 2. 勾选桌面快捷方式、开始菜单快捷方式、安装后立即启动 → 点「安装」
@@ -46,14 +46,14 @@ DSH（DeepSeek Harness 桌面版）把会话、记忆、配置都放在 `~\.dsh`
 命令行静默安装（适合脚本 / 批量）：
 
 ```powershell
-DSH急救箱-安装包-v0.1.exe /S /D=C:\Tools\DSH-Emergency-Kit /NODESKTOP /NOSTARTMENU
+DSH-Emergency-Kit-v0.1.0-setup.exe /S /D=C:\Tools\DSH-Emergency-Kit /NODESKTOP /NOSTARTMENU
 ```
 
 exe 未签名：SmartScreen 提示「已保护你的电脑」时点「更多信息」→「仍要运行」。
 
 ### 方式 B：zip 绿色包
 
-从 Releases 下载 `DSH急救箱-用户态-v0.1.zip`，解压到任意文件夹（不要直接在压缩包里双击），双击 `DSH急救箱.cmd`。
+从 Releases 下载 `DSH-Emergency-Kit-v0.1.0-portable.zip`（绿色包），解压到任意文件夹（不要直接在压缩包里双击），双击 `DSH急救箱.cmd`。
 
 ## 三步上手
 
