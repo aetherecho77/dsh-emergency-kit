@@ -1,0 +1,24 @@
+# 构建产物（Release 单独上传）
+dist/*.zip
+dist/*.exe
+dist/_stage/
+
+# 本机私有去敏词（只在本机 grep-check 时加载）
+tests/grep-patterns.local.txt
+
+# 测试产物 / 沙箱假环境（含本机路径）
+tests/_out/
+tests/fake-env/
+tests/test-report.json
+tests/ui-report.json
+tests/grep-report.json
+
+# 内部交付报告与验收素材（含本机信息，不入库）
+verify/
+RESULT-绿壳子.md
+
+# 运行状态文件（永远不该进仓库）
+binding.json
+state.json
+rescue-ok.json
+*.credentials*
